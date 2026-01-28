@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <title>Analizador Léxico</title>
   <style>
-
+/* José Antonio Matuz 6N */
     body { font-family: sans-serif; margin: 20px; }
     textarea { width: 100%; height: 100px; }
     button { margin-top: 10px; padding: 5px 10px; }
@@ -28,7 +28,7 @@
 
   <h1>Analizador Léxico</h1>
   <p>Código fuente:</p>
-  <textarea id="input">x = 10 + 20; Area = 50; Unach = 1;</textarea>
+  <textarea id="input">x = 10 + 20; Unach = 1;</textarea>
   <br>
   <button onclick="analizar()">Generar Tabla</button>
 
@@ -84,8 +84,8 @@
         <table>
           <thead>
             <tr>
+              <th>Token</th>
               <th>Lexema</th>
-              <th>Tipo (Valor)</th>
             </tr>
           </thead>
           <tbody>
